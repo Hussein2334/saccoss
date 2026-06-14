@@ -1,0 +1,20 @@
+[13-Jun-2026 21:21:27 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\saccoss\api\register.php:76
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\saccoss\api\register.php on line 76
+[13-Jun-2026 21:21:30 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\saccoss\api\register.php:76
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\saccoss\api\register.php on line 76
+[13-Jun-2026 21:21:34 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\saccoss\api\register.php:76
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\saccoss\api\register.php on line 76
+[13-Jun-2026 21:21:37 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\saccoss\api\register.php:76
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\saccoss\api\register.php on line 76
+[13-Jun-2026 21:29:26 Africa/Dar_es_Salaam] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\saccoss\register.php:75
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\saccoss\register.php on line 75
